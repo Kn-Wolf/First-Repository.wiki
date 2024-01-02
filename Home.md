@@ -1,7 +1,7 @@
 # Table of Contents
-1. [My Topic Title](#heading-1)
-2. [My topic subtitle, heading 2](#here-is-a-link-to-a-long-header-title)
-3. [My topic subtitle, heading 3](#here-is-a-link-to-the-teachers-email-address) 
+1. [Heading 1](#heading-1)
+2. [Heading 2](#here-is-a-link-to-a-long-header-title)
+3. [Heading 3](#here-is-a-link-to-the-teachers-email-address) 
 
 # Heading 1
 
